@@ -151,7 +151,7 @@ label {
 	font-weight: 400;
 }
 *::-moz-selection {
-	background: #d6b161;
+	background: #15cbef;
 	color: #fff;
 	text-shadow: none;
 }
@@ -221,7 +221,7 @@ label {
 .movie-content-bottom ul li.tag a:hover,
 .breadcrumb-content .breadcrumb li a,
 .breadcrumb-content .title > span {
-	color: #e4d804;
+	color: #1bc7f2;
 }
 .scroll-top,
 .btn:hover,
@@ -230,7 +230,7 @@ label {
 .services-list ul li .icon::before,
 .tr-movie-menu-active button::before,
 .tr-movie-menu-active button::after {
-	background: #e4d804;
+	background:#2caeef;
 }
 
 /* button style */
@@ -238,7 +238,7 @@ label {
     user-select: none;
     -moz-user-select: none;
     background: #12151e none repeat scroll 0 0;
-    border: 2px solid #e4d804;
+    border: 2px solid #2caeef;
     border-radius: 50px;
     color: #e3dfdf;
     cursor: pointer;
@@ -563,7 +563,7 @@ label {
     bottom: 0;
     width: 100%;
     height: 1px;
-    background: #e4d804;
+    background: #0da9f1;
     -webkit-transition: all 0.3s ease-out 0s;
     -moz-transition: all 0.3s ease-out 0s;
     -ms-transition: all 0.3s ease-out 0s;
@@ -669,7 +669,7 @@ label {
     background: 0 0;
     border: none;
     cursor: pointer;
-	color: #e4d804;
+	color: #09b4f7;
     top: 8px;
 }
 .modal-backdrop {
@@ -693,6 +693,17 @@ label {
 }
 .nav-logo img {
 	width: 150px;
+}
+
+.logo {
+    width: 150px;
+}
+.sub-tittle {
+    color: #2caeef;
+    font-size: 4vw;
+}
+.title-span {
+    color: #2caeef;
 }
 .mobile-menu {
 	position: fixed;
@@ -969,51 +980,80 @@ label {
     padding-right: 14px;
 }
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* 6. Banner */
 .banner-bg {
-    padding: 295px 0 273px;
+    padding: 295px 20px 275px;
     background-position: center;
     background-size: cover;
 }
 .banner-content .sub-title {
 	font-size: 26px;
 	margin-bottom: 10px;
+    color: #2caeef;
 }
-.banner-content .title {
-    font-size: 60px;
+.banner-content .title > span {
+    font-size: 45px;
     line-height: 1.2;
     margin-bottom: 29px;
+    color: #2caeef;
+
+    
+    
 }
 .banner-meta {
     margin-bottom: 35px;
+    
 }
 .banner-meta ul {
     display: flex;
     flex-wrap: wrap;
+    
+    
 }
 .banner-meta ul li {
     display: flex;
     align-items: center;
     margin-bottom: 15px;
 	margin-right: 18px;
+    
 }
 .banner-meta ul li:last-child {
 	margin-right: 0;
+    
+
 }
 .banner-meta ul li.quality > span {
     font-size: 11px;
     text-transform: uppercase;
     color: #21232b;
-    background: #fff;
+    background: #f9f9f9;
     font-weight: 700;
     padding: 7px 11px;
     line-height: 1;
+    
 }
 .banner-meta ul li.quality > span:last-child {
     background: transparent;
     color: #fff;
     margin-left: 9px;
-    border: 2px solid #fff;
+    border: 2px solid #fefdfd;
     padding: 5px 10px;
 }
 .banner-meta ul li.category > a {
@@ -1027,7 +1067,7 @@ label {
 .banner-meta ul li.release-time > span {
     font-size: 14px;
     font-weight: 500;
-    color: #e3dfdf;
+    color: #fafafa;
 }
 .banner-meta ul li.release-time > span + span {
 	margin-left: 15px;
@@ -1035,6 +1075,7 @@ label {
 .banner-meta ul li.release-time > span > i {
 	font-size: 12px;
 	margin-right: 5px;
+    color: #2caeef;
 }
 .slider-bg {
     background-position: top center;
@@ -1049,9 +1090,13 @@ label {
     margin-right: -15px;
 }
 
+
+
+
+
 /* 7. Up-coming */
 .ucm-bg {
-    padding: 120px 0 70px;
+    padding: 20px 0 0px;
     background-position: center;
     background-size: cover;
     position: relative;
@@ -1116,7 +1161,7 @@ label {
 .ucm-nav-wrap .nav-tabs .nav-link.active,
 .movie-bg .tr-movie-menu-active button.active {
 	color: #fff;
-	border-color: #e4d804;
+	border-color: #04b3e4;
 }
 .ucm-nav-wrap {
     display: flex;
@@ -1286,7 +1331,7 @@ label {
 .movie-item-two .movie-content > .rating {
     font-size: 10px;
     letter-spacing: -.5px;
-    color: #e4d804;
+    color: #04b3e4;
     margin-bottom: 10px;
 }
 .movie-item-two .movie-content .title {
@@ -1352,7 +1397,7 @@ label {
 .movie-content-bottom ul li .like i {
     font-size: 12px;
     margin-right: 5px;
-    color: #c77f01;
+    color: #04b3e4;
 }
 .movie-bg {
     background-position: top center;
@@ -1360,11 +1405,27 @@ label {
     padding: 120px 0 120px;
 }
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* 8. Services */
 .services-bg {
     background-position: center;
     background-size: cover;
-    padding: 120px 0;
+    padding: 50px 0 0px;
 }
 .services-img-wrap {
     position: relative;
@@ -1373,7 +1434,7 @@ label {
 	max-width: 100%;
 }
 .services-img-wrap .download-btn {
-    background: #e4d804;
+    background: #04b3e4;
     text-transform: uppercase;
     font-size: 12px;
     font-weight: 500;
@@ -1423,7 +1484,7 @@ label {
     height: 95px;
     line-height: 93px;
     text-align: center;
-    border: 1px dashed #e4d804;
+    border: 1px dashed #04b3e4;
     border-radius: 50%;
     flex: 0 0 95px;
     position: relative;
@@ -1609,7 +1670,7 @@ label {
 }
 .movie-item-row .movie-poster .overlay-btn li:first-child .btn,
 .movie-item-three .movie-poster .overlay-btn li:nth-child(2) .btn {
-    background: #e4d804;
+    background: #04b3e4;
     color: #151517;
 }
 .movie-item-row .movie-item-two:hover .movie-poster .overlay-btn li,
@@ -1648,7 +1709,7 @@ label {
 }
 .movie-item-three .movie-poster .overlay-btn li.rating {
     font-size: 12px;
-    color: #e4d804;
+    color: #04b3e4;
 }
 
 /* 10. Gallery */
@@ -1711,7 +1772,7 @@ label {
 	margin-right: 5px;
 }
 .slider-nav > span:hover {
-	color: #e4d804;
+	color: #04b3e4;
 }
 
 /* 11. Pagination */
@@ -1731,15 +1792,19 @@ label {
 .pagination-wrap ul li.active a,
 .pagination-wrap ul li a:hover {
     color: #171d22;
-    border-color: #e4d804;
-    background: #e4d804;
+    border-color: #04b3e4;
+    background: #04b3e4;
 }
+
+
+
+
 
 /* 12. Live-show */
 .live-bg {
     background-position: left center;
     background-size: cover;
-    padding: 120px 0 120px;
+    padding: 30px 0 0px;
 }
 .live-bg .title-style-two .sub-title {
 	color: #656363;
@@ -1797,13 +1862,17 @@ label {
 }
 .live-movie-content > .btn {
     box-shadow: 0px 3px 24px 0px rgba(160, 160, 160, 0.5);
-    background: #e4d804;
+    background: #04b3e4;
     color: #1e1b29;
 }
 .live-movie-content > .btn:hover {
 	background: transparent;
 	box-shadow: none;
 }
+
+
+
+
 
 /* 13. Movie-details */
 .movie-details-area {
@@ -1830,7 +1899,7 @@ label {
 .movie-details-content h5 {
     font-size: 26px;
     margin-bottom: 10px;
-    color: #e4d804;
+    color: #04b3e4;
 }
 .movie-details-content h2 {
     font-size: 60px;
@@ -1841,7 +1910,7 @@ label {
 }
 .movie-details-content h2 > span,
 .movie-details-prime ul li.share a:hover {
-    color: #e4d804;
+    color: #04b3e4;
 }
 .movie-details-content p {
     margin-bottom: 0;
@@ -1908,10 +1977,10 @@ label {
     background: transparent;
 }
 .movie-details-prime ul li.watch .btn:hover {
-    background: #e4d804;
+    background: #04b3e4;
 }
 .movie-details-btn .download-btn {
-    background: #e4d804;
+    background: #04b3e4;
     text-transform: uppercase;
     font-size: 12px;
     font-weight: 500;
@@ -1958,7 +2027,7 @@ label {
 }
 .total-views-count p i {
     margin-left: 12px;
-    color: #e4d804;
+    color: #04b3e4;
 }
 .episode-watch-wrap .card {
     position: relative;
@@ -1999,7 +2068,7 @@ label {
 .episode-watch-wrap .card-body ul li a:hover,
 .episode-watch-wrap .card-body ul li a i,
 .episode-watch-wrap .card .card-header button .video-count {
-    color: #e4d804;
+    color: #04bfe4;
 }
 .episode-watch-wrap .card .card-header button.collapsed .video-count {
     color: #9b9b9b;
@@ -2025,7 +2094,7 @@ label {
     color: #e3dfdf;
 }
 .episode-watch-wrap .card-body ul li .duration i {
-    color: #e4d804;
+    color: #04a8e4;
     margin-right: 7px;
 }
 .episode-watch-wrap .card-body ul li a {
@@ -2059,7 +2128,7 @@ label {
     margin-bottom: 30px;
 }
 .movie-history-wrap .title span {
-    color: #e4d804;
+    color: #04b3e4;
 }
 .movie-history-wrap p {
     margin-bottom: 0;
@@ -2068,6 +2137,12 @@ label {
 .movie-history-wrap {
     margin-top: 75px;
 }
+
+
+
+
+
+
 
 /* 14. Pricing */
 .pricing-bg {
@@ -2088,7 +2163,7 @@ label {
 .pricing-box-item.active,
 .pricing-box-item:hover {
     border-radius: 4px;
-    border-color: #e4d804;
+    border-color: #04b7e4;
 }
 .pricing-top {
     text-align: center;
@@ -2103,7 +2178,7 @@ label {
     border-radius: 4px;
     box-shadow: 0px 3px 5px 0px rgba(0, 0, 0, 0.14),inset 0px 3px 7px 0px rgba(0, 0, 0, 0.31);
     max-width: 138px;
-    background: #e4d804;
+    background: #04ace4;
     padding: 30px 25px;
     margin: 22px auto 0;
 }
@@ -2134,7 +2209,7 @@ label {
     padding-right: 5px;
 }
 .pricing-list ul li.quality span {
-    color: #e4d804;
+    color: #04c6e4;
 }
 .pricing-list ul li:last-child {
     margin-bottom: 0;
@@ -2150,24 +2225,47 @@ label {
     background: #20212b;
 }
 .pricing-btn .btn:hover {
-    background: #e4d804;
+    background: #04bfe4;
 }
+
+
+
+
+
+
+
 
 /* 15. Tv-series */
 .tv-series-bg {
     background-position: center;
     background-size: cover;
-    padding: 120px 0 70px;
+    padding: 20px 0 70px;
 }
 .tr-movie-btn .btn {
     letter-spacing: 0;
-    background: #e4d804;
+    background: #04e4dd;
     color: #1a1e21;
 }
 .tr-movie-btn .btn:hover {
     background: transparent;
     color: #fff;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* 16. Blog */
 .blog-bg {
@@ -2258,7 +2356,7 @@ label {
 .blog-post-meta .read-more a {
     font-size: 14px;
     font-weight: 600;
-    color: #e4d804;
+    color: #21a6e9;
 }
 .blog-post-meta .read-more a i {
     margin-left: 5px;
@@ -2626,6 +2724,24 @@ label {
     color: #e4d804;
 }
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* 17. Newsletter */
 .newsletter-bg {
     background-position: center;
@@ -2667,10 +2783,30 @@ label {
     border-radius: 4px;
     background: #171d22;
     border-color: #171d22;
-    color: #e4d804;
+    color: #19dcea;
     font-size: 14px;
     padding: 15px 34px;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* 18. Contact */
 .contact-bg {
@@ -2693,7 +2829,7 @@ label {
     bottom: 0;
     width: 40px;
     height: 3px;
-    background: #e4d804;
+    background: #04e4e4;
     border-radius: 1.5px;
 }
 .contact-form {
@@ -2723,7 +2859,7 @@ label {
 }
 .contact-form input:focus,
 .contact-form textarea:focus {
-    border-color: #e4d804;
+    border-color: #04c6e4;
 }
 .contact-info-wrap {
     background: #1f1e24;
@@ -2756,7 +2892,7 @@ label {
     text-align: center;
     font-size: 16px;
     color: #1f1e24;
-    background: #e4d804;
+    background: #04d9e4;
     line-height: 46px;
     border-radius: 50%;
     margin-right: 15px;
@@ -2775,6 +2911,28 @@ label {
     background-size: cover;
     cursor: pointer;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* 19. Footer */
 .footer-top-wrap {
@@ -2836,7 +2994,7 @@ label {
     border: none;
     background: transparent;
     font-size: 12px;
-    color: #e4d804;
+    color: #04a5e4;
     padding: 0;
 }
 .footer-search form button::before {
@@ -2920,6 +3078,162 @@ label {
     max-width: 100%;
 }
 
+/* 21. Live Trading Prices */
+.live-trading-prices-area {
+    padding: 60px 0;
+    background: linear-gradient(135deg, #171D22 0%, #1a1f28 100%);
+    position: relative;
+}
+
+.live-trading-prices-area .section-title {
+    margin-bottom: 50px;
+}
+
+.live-trading-prices-area .section-title h2 {
+    color: #fff;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.live-trading-prices-area .section-title p {
+    color: #bcbcbc;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.price-card {
+    background: #1a2332;
+    border: 1px solid rgba(4, 165, 228, 0.2);
+    border-radius: 10px;
+    padding: 30px;
+    transition: all 0.3s ease;
+    height: 100%;
+    box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.3);
+}
+
+.price-card:hover {
+    background: #1f2d3d;
+    border-color: rgba(4, 165, 228, 0.5);
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 30px 0px rgba(4, 165, 228, 0.2);
+}
+
+.price-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(4, 165, 228, 0.1);
+}
+
+.price-title {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.badge {
+    background: #04a5e4;
+    color: #fff;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.price-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.price-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.price-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.symbol {
+    color: #bcbcbc;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.price-data {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.price {
+    color: #04a5e4;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.change {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 4px;
+}
+
+.change.up {
+    color: #27b44a;
+    background: rgba(39, 180, 74, 0.1);
+}
+
+.change.down {
+    color: #ff4444;
+    background: rgba(255, 68, 68, 0.1);
+}
+
+.forex-card {
+    border-top: 3px solid #04a5e4;
+}
+
+.commodities-card {
+    border-top: 3px solid #ffc107;
+}
+
+.crypto-card {
+    border-top: 3px solid #ff6b6b;
+}
+
+.disclaimer {
+    color: #888;
+    font-size: 12px;
+    font-weight: 500;
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .live-trading-prices-area {
+        padding: 40px 0;
+    }
+    
+    .live-trading-prices-area .section-title h2 {
+        font-size: 24px;
+    }
+    
+    .price-card {
+        padding: 20px;
+    }
+}
+
 /* 20. Preloader */
 #preloader{
 	background-color: #171D22;
@@ -2943,5 +3257,30 @@ label {
     -webkit-transform: translate(-50%, -50%);
     transform: translate(-50%, -50%);
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
